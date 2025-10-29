@@ -1,0 +1,13 @@
+{
+  "users": [
+    {
+      "id": "1761553134012",
+      "fullName": "Mohit Sahota",
+      "email": "mohit@gmail.com",
+      "password": "Qqqq111!",
+      "phoneNumber": "1234567890",
+      "gender": "male",
+      "terms": true
+    }
+  ]
+}
